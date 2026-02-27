@@ -1,0 +1,7 @@
+{
+  "name": "Beauty & Wellness Multi-Branch Management System (BWMS)",
+  "description": "A comprehensive cloud-based management platform for spas, salons, and wellness centers. Features include multi-branch operations, real-time booking calendar, POS with commission tracking, inventory management, and AI-driven business insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
